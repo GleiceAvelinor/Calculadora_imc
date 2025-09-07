@@ -60,6 +60,6 @@ Feito com 💙 por **Gleice Avelino**
 ---
 
 ```
-🔗 [Deploy online](https://seuprojeto.com)  
+🔗 [Deploy online](https://vercel.com/gleices-projects/calculadora-imc) 
 🔗 [Documentação do IMC](https://www.gov.br/saude/imc)
 
