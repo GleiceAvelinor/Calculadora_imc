@@ -1,4 +1,3 @@
-Claro, Gleice! Aqui está um exemplo de um **README.md** bem estruturado para o seu projeto de Calculadora de IMC. Ele explica o propósito, como usar, tecnologias envolvidas e outras informações úteis:
 
 ---
 
